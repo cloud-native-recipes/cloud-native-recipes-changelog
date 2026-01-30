@@ -1,1 +1,1 @@
-# cloud-native-recipes-changelog
+# Changelog for Cloud Native Recipes Changelog
